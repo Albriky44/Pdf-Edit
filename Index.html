@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية - PDF Editor</title>
+  <style>
+    :root {
+      --bg: #f4f8f6;
+      --card: #ffffff;
+      --primary: #1f6f5c;
+      --primary-soft: #e6f2ee;
+      --text: #1e293b;
+      --muted: #556575;
+      --border: #dce7e3;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 24px 16px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .lang-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .lang-btn:hover {
+      opacity: 0.92;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      color: var(--text);
+      margin-top: 24px;
+      margin-bottom: 10px;
+      padding-inline-start: 12px;
+      border-inline-start: 4px solid var(--primary);
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    ul {
+      padding-inline-start: 22px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .contact-box {
+      background: var(--primary-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      margin-top: 20px;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <span class="badge">PDF Editor</span>
+      <button class="lang-btn" id="toggleLangBtn" type="button" onclick="toggleLanguage()">
+        English
+      </button>
+    </div>
+
+    <!-- النسخة العربية -->
+    <div id="content-ar">
+      <h1>سياسة الخصوصية</h1>
+      <p class="updated">آخر تحديث: ديسمبر 2026</p>
+
+      <p>
+        يحترم تطبيق <strong>PDF Editor</strong> خصوصيتك ويحرص على حماية ملفاتك وبياناتك. توضح هذه السياسة كيفية تعامل التطبيق مع الملفات والأذونات والبيانات عند استخدامه على جهازك.
+      </p>
+
+      <h2>1. معالجة الملفات والبيانات محلياً</h2>
+      <ul>
+        <li>تتم معالجة وتحرير وقراءة ملفات PDF محلياً على جهازك دون الحاجة إلى رفع ملفاتك إلى خوادم خارجية مملوكة لنا.</li>
+        <li>لا نقوم بجمع أو تخزين أو بيع أو مشاركة مستنداتك الشخصية أو محتوى ملفات PDF مع أي أطراف ثالثة.</li>
+      </ul>
+
+      <h2>2. الأذونات والوصول إلى الملفات</h2>
+      <ul>
+        <li>يطلب التطبيق أذونات الوصول إلى الملفات أو التخزين فقط عند قيامك بفتح مستند PDF أو تعديله أو حفظه أو تصديره بناءً على طلبك المباشر.</li>
+        <li>يمكنك إدارة الأذونات أو إلغاؤها في أي وقت من إعدادات جهازك.</li>
+      </ul>
+
+      <h2>3. الاشتراكات وخدمات المتجر</h2>
+      <ul>
+        <li>تتم عمليات الشراء أو الاشتراكات (إن وُجدت) عبر متجر التطبيقات الرسمي المعني (مثل Google Play أو Huawei AppGallery) وفق شروط وسياسات خصوصية المتجر الخاص بك، ولا نطلع على بيانات بطاقتك البنكية.</li>
+        <li>قد تعتمد بعض خدمات النظام أو المتجر على معلومات تقنية أساسية لازمة لتشغيل التطبيق وتحديثه وتقديم الدعم.</li>
+      </ul>
+
+      <h2>4. خصوصية الأطفال</h2>
+      <p>
+        لا يجمع التطبيق عن قصد معلومات شخصية تعريفية من الأطفال دون السن القانوني بما يتوافق مع متطلبات متاجر التطبيقات والأنظمة المعمول بها.
+      </p>
+
+      <h2>5. التعديلات على سياسة الخصوصية</h2>
+      <p>
+        قد نقوم بتحديث سياسة الخصوصية هذه من وقت إلى آخر لتعكس أي تحسينات في التطبيق أو متطلبات المتاجر. سيتم نشر أي تحديث على هذه الصفحة مع تحديث تاريخ «آخر تحديث».
+      </p>
+
+      <div class="contact-box">
+        <h2>6. التواصل معنا</h2>
+        <p>لأي استفسار أو ملاحظة بخصوص سياسة الخصوصية، يمكنك التواصل عبر البريد الإلكتروني:</p>
+        <p><strong>البريد الإلكتروني:</strong> albreki009@gmail.com</p>
+        <p><strong>المطور:</strong> عبدالله محمد البريكي</p>
+      </div>
+    </div>
+
+    <!-- النسخة الإنجليزية -->
+    <div id="content-en" class="hidden" dir="ltr">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 2026</p>
+
+      <p>
+        <strong>PDF Editor</strong> respects your privacy and is committed to protecting your files and data. This policy explains how the app handles files, permissions, and information when used on your device.
+      </p>
+
+      <h2>1. Local Processing of Files and Data</h2>
+      <ul>
+        <li>Viewing, editing, and managing PDF files are performed locally on your device without uploading your documents to external servers operated by us.</li>
+        <li>We do not collect, store, sell, or share your personal documents or PDF file contents with third parties.</li>
+      </ul>
+
+      <h2>2. Permissions and File Access</h2>
+      <ul>
+        <li>The app requests storage or file access permissions solely when you open, edit, save, or export a PDF document at your initiative.</li>
+        <li>You can manage or revoke app permissions at any time through your device settings.</li>
+      </ul>
+
+      <h2>3. Store Billing and Platform Services</h2>
+      <ul>
+        <li>Any purchases or subscriptions are processed through the official app store platform (such as Google Play or Huawei AppGallery) under that store's terms and privacy policy; we do not receive your payment card details.</li>
+        <li>Basic technical or diagnostic data required by the operating system or app store may be handled to maintain app stability and updates.</li>
+      </ul>
+
+      <h2>4. Children's Privacy</h2>
+      <p>
+        This app does not knowingly collect personal identifiable information from children in accordance with applicable store policies and regulations.
+      </p>
+
+      <h2>5. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app improvements or store requirements. Any changes will be posted on this page with an updated revision date.
+      </p>
+
+      <div class="contact-box">
+        <h2>6. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, you can contact us at:</p>
+        <p><strong>Email:</strong> albreki009@gmail.com</p>
+        <p><strong>Developer:</strong> Abdullah Mohammed Al-Buraiki</p>
+      </div>
+    </div>
+
+    <footer>
+      PDF Editor &copy; 2026 — Privacy Policy
+    </footer>
+  </div>
+
+  <script>
+    function toggleLanguage() {
+      const arDiv = document.getElementById("content-ar");
+      const enDiv = document.getElementById("content-en");
+      const btn = document.getElementById("toggleLangBtn");
+      const isArabicVisible = !arDiv.classList.contains("hidden");
+
+      if (isArabicVisible) {
+        arDiv.classList.add("hidden");
+        enDiv.classList.remove("hidden");
+        document.documentElement.lang = "en";
+        document.documentElement.dir = "ltr";
+        btn.textContent = "العربية";
+      } else {
+        enDiv.classList.add("hidden");
+        arDiv.classList.remove("hidden");
+        document.documentElement.lang = "ar";
+        document.documentElement.dir = "rtl";
+        btn.textContent = "English";
+      }
+    }
+  </script>
+</body>
+</html>
